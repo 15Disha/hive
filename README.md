@@ -36,9 +36,11 @@
   <img src="https://img.shields.io/badge/Google_Gemini-supported-4285F4?style=flat-square&logo=google" alt="Gemini" />
 </p>
 
-## Overview
+## What is Hive?
 
-Build autonomous, reliable, self-improving AI agents without hardcoding workflows. Define your goal through conversation with a coding agent, and the framework generates a node graph with dynamically created connection code. When things break, the framework captures failure data, evolves the agent through the coding agent, and redeploys. Built-in human-in-the-loop nodes, credential management, and real-time monitoring give you control without sacrificing adaptability.
+Hive lets you describe a business goal in plain English — it automatically builds, runs, monitors, and self-repairs an AI agent to achieve it. No manual workflow design. No hardcoded logic. Just describe the outcome you want, and Hive handles the rest.
+
+## Overview
 
 Visit [adenhq.com](https://adenhq.com) for complete documentation, examples, and guides.
 
