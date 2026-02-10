@@ -38,7 +38,7 @@
 
 ## What is Hive?
 
-Hive lets you describe a business goal in plain English — it automatically builds, runs, monitors, and self-repairs an AI agent to achieve it. No manual workflow design. No hardcoded logic. Just describe the outcome you want, and Hive handles the rest.
+Hive lets you describe a business goal in plain English; it automatically builds, runs, monitors, and self-repairs an AI agent to achieve it. No manual workflow design. No hardcoded logic. Just describe the outcome you want, and Hive handles the rest.
 
 ## Overview
 
